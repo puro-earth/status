@@ -73,19 +73,20 @@
     "url": "https://api.portal.puro.earth/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.portal.puro.earth.ico",
     "slug": "puro-earth-d-mrv-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 213,
-    "timeDay": 276,
-    "timeWeek": 224,
-    "timeMonth": 243,
-    "timeYear": 213,
+    "time": 212,
+    "timeDay": 176,
+    "timeWeek": 206,
+    "timeMonth": 238,
+    "timeYear": 212,
     "dailyMinutesDown": {
-      "2026-09-03": 11
+      "2026-09-03": 11,
+      "2026-11-29": 0
     }
   },
   {
