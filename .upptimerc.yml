@@ -27,6 +27,22 @@ sites:
     url: https://docs.api.puro.earth/
     assignees:
       - villetou
+  - name: Puro.earth MyPuro API
+    url: https://mypuro.api.puro.earth/mypuro/api
+    assignees:
+      - villetou
+  - name: Puro.earth Registry API
+    url: https://registry.api.puro.earth/registry/api
+    assignees:
+      - villetou
+  - name: Puro.earth Partner API
+    url: https://partner.api.puro.earth/partner/api
+    assignees:
+      - villetou
+  - name: Puro.earth MyPuro 2.0
+    url: https://portal.puro.earth/api/healthcheck
+    assignees:
+      - villetou
 
 status-website:
   favicon: https://raw.githubusercontent.com/puro-earth/status/master/assets/puro_favicon.png
