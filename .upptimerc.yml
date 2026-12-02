@@ -43,6 +43,18 @@ sites:
     url: https://portal.puro.earth/api/healthcheck
     assignees:
       - villetou
+  - name: Puro.earth MyPuro API (UAT)
+    url: https://mypuro.api.purouat.com/mypuro/api
+    assignees:
+      - villetou
+  - name: Puro.earth Registry API (UAT)
+    url: https://registry.api.purouat.com/registry/api
+    assignees:
+      - villetou
+  - name: Puro.earth Partner API (UAT)
+    url: https://partner.api.purouat.com/partner/api
+    assignees:
+      - villetou
 
 status-website:
   favicon: https://raw.githubusercontent.com/puro-earth/status/master/assets/puro_favicon.png
