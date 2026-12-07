@@ -183,18 +183,20 @@
     "url": "https://mypuro.api.purouat.com/mypuro/api",
     "icon": "https://icons.duckduckgo.com/ip3/mypuro.api.purouat.com.ico",
     "slug": "puro-earth-my-puro-api-uat",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.98%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
     "time": 433,
     "timeDay": 365,
     "timeWeek": 433,
     "timeMonth": 433,
     "timeYear": 433,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-07": 2
+    }
   },
   {
     "name": "Puro.earth Registry API (UAT)",
